@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Code Quest 8-Bit — Panel docente</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main>
+      <section class="screen is-active" aria-label="Modo docente">
+        <h1>MODO DOCENTE</h1>
+        <p class="explain">
+          Consulta del banco de preguntas y respuestas correctas. Los alumnos
+          abren solo <strong>index.html</strong> (pantalla de juego).
+        </p>
+        <div class="retro-box">
+          <div id="teacher-content" class="teacher-list"></div>
+          <div class="btn-row">
+            <a class="btn-link" href="index.html">Ir al juego (alumnos)</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/questions.js"></script>
+    <script src="js/teacher.js"></script>
+  </body>
+</html>

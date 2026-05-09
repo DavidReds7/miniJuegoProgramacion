@@ -1,0 +1,69 @@
+Nombre del juego:
+Code Quest 8-Bit
+
+Objetivo del juego:
+Evaluar y reforzar conocimientos básicos de programación (variables, condicionales, ciclos y funciones) mediante preguntas de opción múltiple en un formato corto y retro.
+
+Requisitos funcionales:
+
+Mostrar pantalla de inicio con nombre, explicación y botón Iniciar (alumno).
+Presentar 10 preguntas aleatorias por partida con opciones múltiples (A–D).
+Gestionar 3 vidas iniciales: error resta 1 vida; acierto suma +10 puntos.
+Validar respuesta, mostrar feedback (correcto/incorrecto) y actualizar HUD (nivel, vidas, puntos).
+Mostrar resultado final (victoria/derrota), puntaje final y botón Jugar de nuevo.
+Requisitos no funcionales:
+
+Interfaz responsiva (celular y computadora).
+Diseño retro/arcade con buena legibilidad y contraste.
+Aplicación estática (HTML/CSS/JS) y fácil de ejecutar (abrir en navegador).
+Usuarios:
+
+Alumno/Jugador (usa index.html).
+Docente (consulta banco en docente.html).
+Reglas del juego:
+
+El jugador inicia con 3 vidas.
+Cada respuesta correcta suma 10 puntos.
+Cada respuesta incorrecta resta 1 vida.
+El juego termina en victoria al completar las 10 preguntas con vidas > 0, o en derrota si las vidas llegan a 0.
+Pantallas principales:
+
+Inicio (alumno): index.html (botón Iniciar).
+Pregunta/Juego: nivel, enunciado, opciones, vidas, puntos, feedback.
+Resultado: victoria/derrota, puntaje final, jugar de nuevo.
+Flujo del juego:
+Inicio → Iniciar → (cargar 10 preguntas aleatorias) → Pregunta 1 → validar respuesta + feedback → siguiente pregunta → … → si vidas = 0 ⇒ Resultado (Game Over) / si termina la 10 ⇒ Resultado (Victoria) → Jugar de nuevo (volver a Inicio).
+Docente: abrir docente.html → ver lista de preguntas/respuestas → enlace a index.html.
+
+Tareas de desarrollo:
+
+Diseñar UI retro responsiva (HTML/CSS).
+Implementar lógica del juego (vidas, puntaje, niveles, validación).
+Crear banco de preguntas (concepto + “¿Qué imprimiría este código?”).
+Implementar panel docente separado (docente.html + js/teacher.js).
+Documentar manual, flujo y evidencia de pruebas.
+Casos de prueba:
+
+Abrir index.html y ver inicio con botón Iniciar.
+Iniciar partida: mostrar nivel 1/10, 3 vidas, 0 pts.
+Respuesta correcta: +10 pts, mensaje de acierto, avanzar.
+Respuesta incorrecta: -1 vida, mensaje con opción correcta, avanzar si hay vidas.
+Fin de juego: victoria al completar 10 / derrota al llegar a 0 vidas; “Jugar de nuevo” regresa a inicio.
+Entrega final:
+
+Juego funcional: index.html, css/style.css, js/game.js, js/questions.js
+Panel docente: docente.html, js/teacher.js
+Documentación: MANUAL_USO.md, LISTA_PREGUNTAS.md, EVIDENCIA_PRUEBAS.md, FLUJO_JUEGO.md, README.md
+Cambio solicitado por el cliente:
+Que el juego siempre abra para alumno y que el docente entre por otra forma (página separada). Además, agregar preguntas del tipo “¿Qué imprimiría este código?” con ejemplos simples.
+
+Fases afectadas:
+
+Diseño/UI (inicio sin rol; enlace docente fuera del juego).
+Implementación (separar docente a docente.html y agregar nuevo tipo de preguntas).
+Documentación y pruebas (actualizar manual, flujo y evidencia).
+Decisión del equipo:
+Aceptar
+
+Justificación:
+Mejora la experiencia del alumno (menos opciones/confusión), separa claramente roles y añade preguntas de “salida de código” que refuerzan comprensión básica sin aumentar la complejidad de uso.

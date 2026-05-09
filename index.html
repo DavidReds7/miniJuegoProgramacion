@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Code Quest 8-Bit — Mini juego de programación</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main>
+      <!-- Pantalla 1: Inicio (solo alumno) -->
+      <section id="screen-home" class="screen is-active" aria-label="Inicio">
+        <h1>CODE QUEST<br />8-BIT</h1>
+        <p class="explain">
+          Aventura de preguntas tipo test sobre programación básica: variables,
+          condicionales, ciclos y funciones. Tienes 3 vidas. +10 puntos por
+          acierto; un error resta una vida. Ganas si completas todas las
+          preguntas del nivel con al menos una vida.
+        </p>
+        <div class="retro-box">
+          <div class="btn-row">
+            <button type="button" id="btn-play">Iniciar</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pantalla 2: Pregunta -->
+      <section id="screen-game" class="screen" aria-label="Juego">
+        <div class="retro-box">
+          <div class="hud">
+            <span class="level-badge" id="hud-level">NIVEL 1/10</span>
+            <span id="hud-lives">VIDAS ♥♥♥</span>
+            <span id="hud-score">PTS 0</span>
+          </div>
+          <p class="question-text" id="question-text"></p>
+          <div class="options" id="options" role="group" aria-label="Opciones"></div>
+          <div class="feedback" id="feedback" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- Pantalla 3: Resultado -->
+      <section id="screen-result" class="screen" aria-label="Resultado">
+        <h2 id="result-heading" class="result-title">RESULTADO</h2>
+        <p class="final-stats" id="result-stats"></p>
+        <div class="btn-row">
+          <button type="button" id="btn-play-again">Jugar de nuevo</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/questions.js"></script>
+    <script src="js/game.js"></script>
+  </body>
+</html>
